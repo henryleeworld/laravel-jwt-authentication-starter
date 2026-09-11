@@ -1,4 +1,4 @@
-# Laravel 12 JSON Web Token 起始點
+# Laravel 13 JSON Web Token 起始點
 
 若身分認證成功後，就會為認證令牌簽署、加密，並將其傳遞給用戶端，此時就可以利用 Bearer 作為驗證方案，將認證令牌夾帶在標頭，造訪需要權限的端點，讓服務知道您的身分是合法的。
 
@@ -37,11 +37,11 @@ $ php artisan scribe:generate
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/2zjd2DP.png)
+![](https://i.imgur.com/SoxgHPQ.png)
 > 傳送 HTML 表單資料註冊建立使用者，即可取得認證令牌
 
-![](https://i.imgur.com/aCKCVg2.png)
+![](https://i.imgur.com/8E0OCGq.png)
 > 傳送 HTML 表單資料使用建立使用者來做登入，即可取得認證令牌
 
-![](https://i.imgur.com/XqwzPeJ.png)
+![](https://i.imgur.com/sJurDzY.png)
 > 建議找不同領域或程度的開發者來閱讀文件，確認文件的內容適合任何程度的人閱讀
